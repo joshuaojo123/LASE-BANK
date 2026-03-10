@@ -63,8 +63,7 @@ document.getElementById("msg").innerHTML = "Transfer Submitted ✔ <br>Status: P
 let pendingList = document.getElementById("pendingList");
 if(pendingList){
 let pending = JSON.parse(localStorage.getItem("pending"));
-if(pending.length===0) pendingList.innerHTML = "";
-pending.forEach((t,i)=>{
+if(pending.length===0) pending.forEach((t,i)=>{
 pendingList.innerHTML += `<div class="list-group-item d-flex justify-content-between align-items-center">
 <div><b>${t.name}</b><br><small>${t.account} | ${t.note||""}</small></div>
 <span class="badge bg-warning">${t.status}</span>
